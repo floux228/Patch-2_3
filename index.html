@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#111923">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="stylesheet" href="./style.css">
+<title>Елисей сын шлюхи — 3D</title>
+</head>
+<body>
+<div id="game">
+  <div id="topbar"><b>ЕЛИСЕЙ СЫН ШЛЮХИ</b><span id="status">ГОТОВ К МАТЧУ</span></div>
+  <div id="hud"><span id="hp">❤ 100</span><span id="ammo">30 / 90</span><span id="score">СЧЁТ 0</span><span id="weapon">ПИСТОЛЕТ</span></div>
+  <div id="crosshair">+</div><canvas id="minimap" width="160" height="160"></canvas><label id="soundToggle">🔊 <input id="sound" type="checkbox" checked> ЗВУК</label>
+  <div id="menu" class="panel">
+    <h1>ЕЛИСЕЙ СЫН ШЛЮХИ</h1><p>3D • вид от первого лица</p>
+    <button id="start">НАЧАТЬ МАТЧ</button>
+    <small>На ПК: WASD — движение, мышь — обзор, ЛКМ — огонь, R — перезарядка, 1–4 — оружие, F — машина, G — самолёт.<br>На телефоне: левый джойстик — движение, правая часть экрана — обзор.</small>
+  </div>
+  <div id="pause" class="panel hidden"><h2>ПАУЗА</h2><button id="resume">ПРОДОЛЖИТЬ</button><button id="restart">ЗАНОВО</button></div>
+  <div id="end" class="panel hidden"><h2 id="endTitle">МАТЧ ОКОНЧЕН</h2><p id="endText"></p><button id="again">ЕЩЁ РАЗ</button></div>
+  <div id="mobile">
+    <div id="stick"><div id="knob"></div></div>
+    <button id="fire">ОГОНЬ</button><button id="reload">↻</button><button id="vehicle">🚗 СЕСТЬ</button><button id="plane">✈️ САМОЛЁТ</button><button id="weaponNext">ОРУЖИЕ</button>
+  </div>
+  <div id="hint">Поднимайся по лестницам на верхние площадки</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body></html>
